@@ -17,6 +17,7 @@ tetranex.patches.project_link  #23-11-2026-00
 tetranex.patches.bank_account  #30-11-2026-02
 tetranex.patches.swift_code  #01-12-2026-00
 tetranex.patches.quotation_validity  #04-12-2026-00
+tetranex.patches.tracking_no  #14-12-2026-00
 
 
 [post_model_sync]
