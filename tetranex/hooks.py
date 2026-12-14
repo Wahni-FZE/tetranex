@@ -137,6 +137,12 @@ doctype_js = {"Quotation": "public/js/margin_calc.js"}
 # ---------------
 # Hook on document methods and events
 
+doc_events = {
+	"Quotation": {
+		"validate": "tetranex.tracking_no.set_quotation_tracking_no",
+	},
+}
+
 # doc_events = {
 # 	"*": {
 # 		"on_update": "method",
